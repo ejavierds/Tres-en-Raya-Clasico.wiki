@@ -28,3 +28,8 @@ El Juego de Tres en Raya no solo es una forma de entretenimiento, sino que tambi
 - Toma de decisiones: El juego enseña a evaluar las consecuencias de cada movimiento y a anticipar las acciones del oponente.
 - Paciencia y concentración: Mantener la atención y la calma durante el juego es esencial para el éxito.
 - Resolución de problemas: Los jugadores aprenden a encontrar soluciones creativas en situaciones desafiantes.
+
+## Referencias Consultadas
+
+* [Historia y Razones para Jugar Juego Tres en Raya | Vicente Tortajada, 2024](https://www.samalic.com/blog/descubre-el-juego-de-tres-en-raya-historia-y-razones-para-jugar/)
+* [Tres en raya: su historia medieval | Inés Luján, 2016](https://www.uv.es/uvweb/master-historia-formacion-mundo-occidental/es/blog/tres-raya-historia-medieval-1285960141137/GasetaRecerca.html)
