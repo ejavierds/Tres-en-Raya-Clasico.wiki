@@ -2,7 +2,7 @@
 
 ## Historia
 
-El Juego de Tres en Raya, conocido internacionalmente como Tic-Tac-Toe, es un juego de estrategia de dos jugadores que se juega en un tablero de 3x3. Su origen se remonta a tiempos antiguos, con versiones similares encontradas en civilizaciones como la romana y la egipcia. Se cree que el juego ha existido en diversas formas durante más de 3,000 años. En la Edad Media, se popularizó en Europa, donde se le conocía como "Noughts and Crosses" en Inglaterra. A lo largo de los años, el juego ha evolucionado y se ha adaptado a diferentes culturas, convirtiéndose en un clásico que ha perdurado en el tiempo.
+El Juego de Tres en Raya, conocido internacionalmente como Tic-Tac-Toe, es un juego de estrategia de dos jugadores que se juega en un tablero de 3x3. Su origen se remonta a tiempos antiguos, con versiones similares encontradas en civilizaciones como la romana y la egipcia. Se cree que el juego ha existido en diversas formas durante más de 3,000 años. En la Edad Media, se popularizó en Europa, donde se le conocía como "Noughts and Crosses" (Ceros y Cruces) en Inglaterra. A lo largo de los años, el juego ha evolucionado y se ha adaptado a diferentes culturas, convirtiéndose en un clásico que ha perdurado en el tiempo.
 
 ## Características
 
@@ -32,4 +32,5 @@ El Juego de Tres en Raya no solo es una forma de entretenimiento, sino que tambi
 ## Referencias Consultadas
 
 * [Historia y Razones para Jugar Juego Tres en Raya | Vicente Tortajada, 2024](https://www.samalic.com/blog/descubre-el-juego-de-tres-en-raya-historia-y-razones-para-jugar/)
+* [Tres en Raya – matemáticas y naturaleza | Escuela In Natura, 2024](https://escuelainnatura.com/tres-en-raya-matematicas-y-naturaleza/)
 * [Tres en raya: su historia medieval | Inés Luján, 2016](https://www.uv.es/uvweb/master-historia-formacion-mundo-occidental/es/blog/tres-raya-historia-medieval-1285960141137/GasetaRecerca.html)
